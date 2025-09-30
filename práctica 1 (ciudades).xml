@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ciudades>
+    <Ciudad nombre="Málaga" biblioteca="Biblioteca Provincial de Málaga">
+        <Libro>
+            <Titulo>La sombra del viento</Titulo>
+            <Autor>Carlos Ruiz Zafón</Autor>
+        </Libro>
+        <Libro>
+            <Titulo>El alquimista</Titulo>
+            <Autor>Paulo Coelho</Autor>
+        </Libro>
+    </Ciudad>
+    <Ciudad nombre="Granada" biblioteca="Biblioteca Pública Provincial de Granada">
+        <Libro>
+            <Titulo>Don Quijote de la Mancha</Titulo>
+            <Autor>Miguel de Cervantes</Autor>
+        </Libro>
+        <Libro>
+            <Titulo>Cien años de soledad</Titulo>
+            <Autor>Gabriel García Márquez</Autor>
+        </Libro>
+    </Ciudad>
+</Ciudades>
